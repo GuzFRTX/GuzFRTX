@@ -20,16 +20,20 @@ Atualmente estudando Sistemas de Informação na Universidade Veiga de Almeida (
 ### Tecnologias e ferramentas
 
 **Front-end**
-`JavaScript` `TypeScript` `Vue.js` `Nuxt` `React` `Vite` `GSAP` `Lenis` `HTML5` `CSS3`
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,vue,nuxt,react,vite,html,css)](https://skillicons.dev)
 
 **Back-end e dados**
-`Node.js` `REST APIs` `Prisma` `PostgreSQL` `Neon Database`
+
+[![My Skills](https://skillicons.dev/icons?i=nodejs,postgres,prisma)](https://skillicons.dev)
 
 **Infraestrutura e deploy**
-`Git` `GitHub` `Docker` `Linux` `Nginx` `Caddy` `PM2` `Netlify` `Render`
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,docker,linux,nginx,netlify)](https://skillicons.dev)
 
 **Suporte e sistemas**
-`Windows` `Active Directory` `MV Soul` `Hardware` `Redes` `Troubleshooting`
+
+[![My Skills](https://skillicons.dev/icons?i=windows,vscode)](https://skillicons.dev)
 
 ### Projetos em destaque
 
@@ -74,16 +78,20 @@ Currently studying Information Systems at Universidade Veiga de Almeida (UVA), R
 ### Technologies & tools
 
 **Front-end**
-`JavaScript` `TypeScript` `Vue.js` `Nuxt` `React` `Vite` `GSAP` `Lenis` `HTML5` `CSS3`
+
+[![My Skills](https://skillicons.dev/icons?i=js,ts,vue,nuxt,react,vite,html,css)](https://skillicons.dev)
 
 **Back-end & data**
-`Node.js` `REST APIs` `Prisma` `PostgreSQL` `Neon Database`
+
+[![My Skills](https://skillicons.dev/icons?i=nodejs,postgres,prisma)](https://skillicons.dev)
 
 **Infrastructure & deployment**
-`Git` `GitHub` `Docker` `Linux` `Nginx` `Caddy` `PM2` `Netlify` `Render`
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,docker,linux,nginx,netlify)](https://skillicons.dev)
 
 **Support & systems**
-`Windows` `Active Directory` `MV Soul` `Hardware` `Networking` `Troubleshooting`
+
+[![My Skills](https://skillicons.dev/icons?i=windows,vscode)](https://skillicons.dev)
 
 ### Featured projects
 
