@@ -40,7 +40,6 @@ Atualmente estudando Sistemas de Informação na Universidade Veiga de Almeida (
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [**Santidade em Foco**](https://github.com/GuzFRTX/santidade-em-foco) | Portfólio responsivo para fotógrafo e videomaker — galerias, carrosséis e animações fluidas | Vue.js · Nuxt · TypeScript · GSAP · Lenis |
-| [**Guz Room**](https://github.com/GuzFRTX/guz-room) | Portfólio interativo em pixel art 2D com objetos clicáveis como navegação | Vue.js · Nuxt · TypeScript · GSAP |
 | [**Agenda Acadêmica**](https://github.com/GuzFRTX/agenda-academica) | PWA para organização de tarefas, disciplinas e prazos com autenticação e CRUD | React · Vite · Prisma · PostgreSQL · Neon |
 
 ### Homelab — Guz Lab
@@ -98,7 +97,6 @@ Currently studying Information Systems at Universidade Veiga de Almeida (UVA), R
 | Project | Description | Stack |
 |---|---|---|
 | [**Santidade em Foco**](https://github.com/GuzFRTX/santidade-em-foco) | Responsive portfolio for a photographer and videomaker — galleries, carousels, and smooth animations | Vue.js · Nuxt · TypeScript · GSAP · Lenis |
-| [**Guz Room**](https://github.com/GuzFRTX/guz-room) | Interactive 2D pixel art portfolio where clickable room objects serve as navigation | Vue.js · Nuxt · TypeScript · GSAP |
 | [**Agenda Acadêmica**](https://github.com/GuzFRTX/agenda-academica) | PWA for organizing tasks, subjects, and deadlines with authentication and full CRUD | React · Vite · Prisma · PostgreSQL · Neon |
 
 ### Homelab — Guz Lab
